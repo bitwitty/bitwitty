@@ -12,7 +12,7 @@ Creative technologist building AI-powered systems that ship into real business e
 
 **[DOAC Knowledge Engine](https://github.com/bitwitty/doac-knowledge-engine)** — Semantic search and AI synthesis over 815+ podcast episodes. 7-step RAG pipeline: transcript ingestion, Voyage AI embeddings, Pinecone vector search, Claude synthesis with timestamped YouTube deep links.
 
-**[Portfolio + Creative Toolkit](https://creative-technologist-portfolio-opal.vercel.app)** — This site, plus three live AI tools (copy rewrite, brief-to-copy, image prompt generator) built on Claude and the Vercel AI SDK.
+**[Portfolio + Creative Toolkit](https://katherinemoffat.vercel.app)** — This site, plus three live AI tools (copy rewrite, brief-to-copy, image prompt generator) built on Claude and the Vercel AI SDK.
 
 ## Stack
 
@@ -20,6 +20,6 @@ TypeScript, Python, Next.js, React, Flask, Claude API, Vercel AI SDK, Supabase, 
 
 ## Links
 
-- [Portfolio](https://creative-technologist-portfolio-opal.vercel.app)
+- [Portfolio](https://katherinemoffat.vercel.app)
 - [LinkedIn](https://linkedin.com/in/moffatkatherine)
 - [Photography](https://instagram.com/katherinemoff.at)
